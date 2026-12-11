@@ -12,4 +12,4 @@
 ## ফাইল ঠিক আছে কিনা যাচাই (ঐচ্ছিক)
 PowerShell: `Get-FileHash QuizLibrary-Setup-1.0.0.exe`
 SHA256 হওয়া উচিত:
-4b8ffe950cac9f5e8da124353bb2f1446f4786e59293d00b69cdb727d5094b18
+3b4521b2476f2ef21ae382a849ade1a295cf2abcc6558cbfd346378d43acf7b8
